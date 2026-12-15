@@ -1,0 +1,26 @@
+[
+  {
+    "kisa_kenar": 112,
+    "model_girisi": "112x112",
+    "C": 0.01,
+    "acc": 0.904,
+    "macro_f1": 0.9041135343557543,
+    "ms_goruntu": 1.28
+  },
+  {
+    "kisa_kenar": 224,
+    "model_girisi": "224x224",
+    "C": 0.001,
+    "acc": 0.956,
+    "macro_f1": 0.9557527222785323,
+    "ms_goruntu": 3.34
+  },
+  {
+    "kisa_kenar": 448,
+    "model_girisi": "448x448",
+    "C": 0.001,
+    "acc": 0.938,
+    "macro_f1": 0.9381294740771201,
+    "ms_goruntu": 11.94
+  }
+]

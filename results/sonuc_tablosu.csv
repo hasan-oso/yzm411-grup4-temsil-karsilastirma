@@ -1,0 +1,25 @@
+﻿Adım,Yöntem ve ayar,Ölçüt,Tahmin,Geliştirme,Kontrol,Not
+2–5,A: HSV 8×8×8 hist + LogReg; C=0.01,Acc / macro-F1,%25–40,doğr. acc 0.370 (C seçimi),0.306 / 0.304,renk tek başına zayıf
+2–5,B: SIFT + BoVW K=200 + LogReg; C=0.001,Acc / macro-F1,%40–55,doğr. acc 0.485 (C seçimi),0.406 / 0.391,C ızgaranın alt ucunda seçildi
+2–5,C: ResNet-18 avgpool + LogReg; C=0.001,Acc / macro-F1,> %90,doğr. acc 0.980 (C seçimi),0.956 / 0.956,ağırlık ImageNet'te önceden eğitilmiş (bkz. sınırlar)
+6(i),"A, gri tonlama (model dondurulmuş)",Acc / macro-F1,≈ %10'a düşer,—,0.110 / 0.058,Δacc = -0.196
+6(i),"B, gri tonlama (model dondurulmuş)",Acc / macro-F1,≈ değişmez,—,0.412 / 0.399,Δacc = +0.006
+6(i),"C, gri tonlama (model dondurulmuş)",Acc / macro-F1,−2…−6 puan,—,0.928 / 0.928,Δacc = -0.028
+6(ii),"A, merkez %50 kırpma (model dondurulmuş)",Acc / macro-F1,−5…−10 puan,—,0.286 / 0.279,Δacc = -0.020
+6(ii),"B, merkez %50 kırpma (model dondurulmuş)",Acc / macro-F1,−10…−20 puan,—,0.366 / 0.349,Δacc = -0.040
+6(ii),"C, merkez %50 kırpma (model dondurulmuş)",Acc / macro-F1,−5…−15 puan,—,0.860 / 0.860,Δacc = -0.096
+D1 (Hasan Oso),"B, K=50; C=0.1",Acc / macro-F1,"K↑ → artış, 200→800 ≤ +3–6",doğr. acc 0.455,0.360 / 0.360,k-means+BoVW 3.3 s
+D1 (Hasan Oso),"B, K=200; C=0.001",Acc / macro-F1,"K↑ → artış, 200→800 ≤ +3–6",doğr. acc 0.485,0.406 / 0.391,k-means+BoVW 1.7 s
+D1 (Hasan Oso),"B, K=800; C=0.001",Acc / macro-F1,"K↑ → artış, 200→800 ≤ +3–6",doğr. acc 0.520,0.424 / 0.417,k-means+BoVW 27.3 s
+D2 (Hamza Alaatar),"n=20/sınıf; A,B,C (C dondurulmuş)",Acc (A / B / C),"C düz; A,B 20'de −8…−15",—,0.280 / 0.372 / 0.938,100 = ana deney
+D2 (Hamza Alaatar),"n=50/sınıf; A,B,C (C dondurulmuş)",Acc (A / B / C),"C düz; A,B 20'de −8…−15",—,0.262 / 0.368 / 0.942,100 = ana deney
+D2 (Hamza Alaatar),"n=100/sınıf; A,B,C (C dondurulmuş)",Acc (A / B / C),"C düz; A,B 20'de −8…−15",—,0.306 / 0.406 / 0.956,100 = ana deney
+D3 (Abdullah Kennas),"C, kısa kenar 112 (112x112); C=0.01",Acc / macro-F1; ms/görüntü,"112: −3…−8; 448: kazanç yok, ≈3–4× süre",—,0.904 / 0.904; 1.28 ms,kaynak 160 px
+D3 (Abdullah Kennas),"C, kısa kenar 224 (224x224); C=0.001",Acc / macro-F1; ms/görüntü,"112: −3…−8; 448: kazanç yok, ≈3–4× süre",—,0.956 / 0.956; 3.34 ms,kaynak 160 px
+D3 (Abdullah Kennas),"C, kısa kenar 448 (448x448); C=0.001",Acc / macro-F1; ms/görüntü,"112: −3…−8; 448: kazanç yok, ≈3–4× süre",—,0.938 / 0.938; 11.94 ms,kaynak 160 px
+D4 (Rama Rayes),C + Lojistik regresyon (C=0.001),Acc / macro-F1,"fark ≤ 3–4 puan, LogReg en iyi",—,0.956 / 0.956,eğitim+tahmin 1.12 s
+D4 (Rama Rayes),"C + k-NN (k=5, standartlaştırılmış, Öklid)",Acc / macro-F1,"fark ≤ 3–4 puan, LogReg en iyi",—,0.936 / 0.936,eğitim+tahmin 0.06 s
+D4 (Rama Rayes),C + Random Forest (500 ağaç),Acc / macro-F1,"fark ≤ 3–4 puan, LogReg en iyi",—,0.944 / 0.944,eğitim+tahmin 1.12 s
+Hata K1,"C, geliştirme 300/sınıf (C dondurulmuş)",Acc; gas pump recall,≤ +1–2 puan,—,0.976; 0.90 (önce 0.80),örnek → chain saw
+Hata K2,"C, TTA (tam+çevirme+5 kırpma)",Acc; golf ball recall,±1 puan,—,0.958; 0.94 (önce 0.94),örnek → parachute
+Hata K3,A ⊕ B + LogReg; C=0.001,Acc / macro-F1,%45–50,doğr. acc 0.450,0.476 / 0.471,cassette→g.truck 17→9; örnek → parachute

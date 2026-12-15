@@ -1,0 +1,20 @@
+[
+  {
+    "siniflandirici": "Lojistik regresyon (C=0.001)",
+    "acc": 0.956,
+    "macro_f1": 0.9557527222785323,
+    "sure_s": 1.12
+  },
+  {
+    "siniflandirici": "k-NN (k=5, standartlaştırılmış, Öklid)",
+    "acc": 0.936,
+    "macro_f1": 0.935979014089417,
+    "sure_s": 0.06
+  },
+  {
+    "siniflandirici": "Random Forest (500 ağaç)",
+    "acc": 0.944,
+    "macro_f1": 0.9440804629982441,
+    "sure_s": 1.12
+  }
+]

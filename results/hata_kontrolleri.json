@@ -1,0 +1,24 @@
+{
+  "K1": {
+    "acc": 0.976,
+    "gas_pump_recall": 0.9,
+    "gas_pump_recall_once": 0.8,
+    "gp_to_chainsaw": 3,
+    "ornek_tahmin": "chain saw"
+  },
+  "K2": {
+    "acc": 0.958,
+    "golf_ball_recall": 0.94,
+    "golf_ball_recall_once": 0.94,
+    "ornek_tahmin": "parachute"
+  },
+  "K3": {
+    "C": 0.001,
+    "val_acc": 0.45,
+    "acc": 0.476,
+    "macro_f1": 0.47106148532669223,
+    "cp_to_gt": 9,
+    "cp_to_gt_once": 17,
+    "ornek_tahmin": "parachute"
+  }
+}

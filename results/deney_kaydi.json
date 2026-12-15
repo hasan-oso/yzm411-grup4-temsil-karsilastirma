@@ -1,0 +1,321 @@
+{
+  "donanim": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 16,
+    "cv2": "4.10.0",
+    "torch": "2.11.0+cu126",
+    "torchvision": "0.26.0+cu126",
+    "sklearn": "1.8.0",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "toplam_sure_s": 172.7,
+  "adim_sureleri_s": {
+    "A": 0.5,
+    "B_sift": 34.3,
+    "B_kmeans_bovw": 9.6,
+    "C": 8.6
+  },
+  "kayitlar": [
+    {
+      "adim": "5-A",
+      "girdi": "Imagenette160 kontrol (500)",
+      "model": "HSV hist 8x8x8",
+      "parametre": "LogReg C=0.01 (doğrulamada seçildi)",
+      "cikti": "acc=0.306, macro-F1=0.304",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 3.6
+    },
+    {
+      "adim": "5-B",
+      "girdi": "Imagenette160 kontrol (500)",
+      "model": "SIFT+BoVW K=200 (OpenCV 4.10)",
+      "parametre": "LogReg C=0.001 (doğrulamada seçildi)",
+      "cikti": "acc=0.406, macro-F1=0.391",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0.2
+    },
+    {
+      "adim": "5-C",
+      "girdi": "Imagenette160 kontrol (500)",
+      "model": "ResNet-18 IMAGENET1K_V1 avgpool",
+      "parametre": "LogReg C=0.001 (doğrulamada seçildi)",
+      "cikti": "acc=0.956, macro-F1=0.956",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 1.4
+    },
+    {
+      "adim": "6-A-gri",
+      "girdi": "kontrol (500), koşul=gri",
+      "model": "Temsil A + LogReg C=0.01 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.110 (Δ=-0.196)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "6-A-kirpma50",
+      "girdi": "kontrol (500), koşul=kirpma50",
+      "model": "Temsil A + LogReg C=0.01 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.286 (Δ=-0.020)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "6-B-gri",
+      "girdi": "kontrol (500), koşul=gri",
+      "model": "Temsil B + LogReg C=0.001 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.412 (Δ=+0.006)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "6-B-kirpma50",
+      "girdi": "kontrol (500), koşul=kirpma50",
+      "model": "Temsil B + LogReg C=0.001 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.366 (Δ=-0.040)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "6-C-gri",
+      "girdi": "kontrol (500), koşul=gri",
+      "model": "Temsil C + LogReg C=0.001 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.928 (Δ=-0.028)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "6-C-kirpma50",
+      "girdi": "kontrol (500), koşul=kirpma50",
+      "model": "Temsil C + LogReg C=0.001 (dondurulmuş)",
+      "parametre": "-",
+      "cikti": "acc=0.860 (Δ=-0.096)",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D1",
+      "girdi": "kontrol (500)",
+      "model": "SIFT+BoVW",
+      "parametre": "K=50, LogReg C=0.1",
+      "cikti": "acc=0.360, macro-F1=0.360",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 3.3
+    },
+    {
+      "adim": "D1",
+      "girdi": "kontrol (500)",
+      "model": "SIFT+BoVW",
+      "parametre": "K=200, LogReg C=0.001",
+      "cikti": "acc=0.406, macro-F1=0.391",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 1.7
+    },
+    {
+      "adim": "D1",
+      "girdi": "kontrol (500)",
+      "model": "SIFT+BoVW",
+      "parametre": "K=800, LogReg C=0.001",
+      "cikti": "acc=0.424, macro-F1=0.417",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 27.3
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil A",
+      "parametre": "n=20/sınıf, C=0.01",
+      "cikti": "acc=0.280",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil B",
+      "parametre": "n=20/sınıf, C=0.001",
+      "cikti": "acc=0.372",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil C",
+      "parametre": "n=20/sınıf, C=0.001",
+      "cikti": "acc=0.938",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil A",
+      "parametre": "n=50/sınıf, C=0.01",
+      "cikti": "acc=0.262",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil B",
+      "parametre": "n=50/sınıf, C=0.001",
+      "cikti": "acc=0.368",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil C",
+      "parametre": "n=50/sınıf, C=0.001",
+      "cikti": "acc=0.942",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil A",
+      "parametre": "n=100/sınıf, C=0.01",
+      "cikti": "acc=0.306",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil B",
+      "parametre": "n=100/sınıf, C=0.001",
+      "cikti": "acc=0.406",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D2",
+      "girdi": "kontrol (500)",
+      "model": "Temsil C",
+      "parametre": "n=100/sınıf, C=0.001",
+      "cikti": "acc=0.956",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0
+    },
+    {
+      "adim": "D3",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 IMAGENET1K_V1",
+      "parametre": "kısa kenar=112, C=0.01",
+      "cikti": "acc=0.904, 1.28 ms/görüntü",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 4.8
+    },
+    {
+      "adim": "D3",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 IMAGENET1K_V1",
+      "parametre": "kısa kenar=224, C=0.001",
+      "cikti": "acc=0.956, 3.34 ms/görüntü",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 8.3
+    },
+    {
+      "adim": "D3",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 IMAGENET1K_V1",
+      "parametre": "kısa kenar=448, C=0.001",
+      "cikti": "acc=0.938, 11.94 ms/görüntü",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 24.2
+    },
+    {
+      "adim": "D4",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 avgpool",
+      "parametre": "Lojistik regresyon (C=0.001)",
+      "cikti": "acc=0.956, macro-F1=0.956",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 1.1
+    },
+    {
+      "adim": "D4",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 avgpool",
+      "parametre": "k-NN (k=5, standartlaştırılmış, Öklid)",
+      "cikti": "acc=0.936, macro-F1=0.936",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 0.1
+    },
+    {
+      "adim": "D4",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 avgpool",
+      "parametre": "Random Forest (500 ağaç)",
+      "cikti": "acc=0.944, macro-F1=0.944",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 1.1
+    },
+    {
+      "adim": "K1",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 avgpool",
+      "parametre": "geliştirme 300/sınıf, C=0.001",
+      "cikti": "{\"acc\": 0.976, \"gas_pump_recall\": 0.9, \"gas_pump_recall_once\": 0.8, \"gp_to_chainsaw\": 3, \"ornek_tahmin\": \"chain saw\"}",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 12.4
+    },
+    {
+      "adim": "K2",
+      "girdi": "kontrol (500)",
+      "model": "ResNet-18 avgpool + LogReg (dondurulmuş)",
+      "parametre": "TTA: tam+çevirme+5 kırpma(160)",
+      "cikti": "{\"acc\": 0.958, \"golf_ball_recall\": 0.94, \"golf_ball_recall_once\": 0.94, \"ornek_tahmin\": \"parachute\"}",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 11.8
+    },
+    {
+      "adim": "K3",
+      "girdi": "kontrol (500)",
+      "model": "HSV hist ⊕ SIFT-BoVW",
+      "parametre": "LogReg C=0.001",
+      "cikti": "{\"C\": 0.001, \"val_acc\": 0.45, \"acc\": 0.476, \"macro_f1\": 0.47106148532669223, \"cp_to_gt\": 9, \"cp_to_gt_once\": 17, \"ornek_tahmin\": \"parachute\"}",
+      "yorum": "",
+      "donanim": "CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 çekirdek); GPU: NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sure_s": 6.6
+    }
+  ]
+}
