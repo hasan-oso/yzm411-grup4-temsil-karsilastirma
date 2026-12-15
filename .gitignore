@@ -1,0 +1,7 @@
+# Veri goruntuleri herkese acik depoya yuklenmez (ortak kural 5)
+data/
+cache/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
